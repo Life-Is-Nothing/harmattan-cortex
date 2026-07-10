@@ -1,0 +1,32 @@
+{
+  "algorithm": "RandomForest",
+  "accuracy": 1.0,
+  "f1": 1.0,
+  "samples": 160,
+  "features": [
+    "url_len",
+    "host_len",
+    "path_len",
+    "query_len",
+    "num_dots",
+    "num_hyphen",
+    "num_at",
+    "num_slash",
+    "has_ip",
+    "has_https",
+    "has_http",
+    "digit_ratio",
+    "entropy",
+    "suspicious_tld",
+    "is_shortener",
+    "brand_in_host",
+    "brand_in_path",
+    "brand_mismatch",
+    "has_login_kw",
+    "has_urgent_kw",
+    "subject_len",
+    "subject_excl",
+    "pct_encoding",
+    "double_slash_path"
+  ]
+}

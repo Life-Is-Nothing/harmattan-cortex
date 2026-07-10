@@ -1,0 +1,18 @@
+{
+  "algorithm": "RandomForest",
+  "samples": 12,
+  "features": [
+    "subject_len",
+    "body_len",
+    "url_count",
+    "urgent_hits",
+    "has_html",
+    "from_entropy",
+    "reply_mismatch",
+    "brand_spoof",
+    "max_url_score",
+    "pct_links",
+    "attachment_hint",
+    "ip_in_url"
+  ]
+}

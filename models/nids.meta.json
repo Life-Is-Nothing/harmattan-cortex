@@ -1,0 +1,5 @@
+{
+  "algorithm": "RandomForest",
+  "samples": 120,
+  "source": "synthetic"
+}

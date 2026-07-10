@@ -1,0 +1,9 @@
+{
+  "algorithm": "RandomForest",
+  "classes": [
+    "dos",
+    "probe",
+    "r2l",
+    "u2r"
+  ]
+}

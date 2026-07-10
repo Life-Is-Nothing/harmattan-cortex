@@ -1,0 +1,16 @@
+services:
+  cortex:
+    build: .
+    ports:
+      - "8100:8100"
+    environment:
+      - CORTEX_HOST=0.0.0.0
+      - CORTEX_PORT=8100
+      - SAHEL_URL=http://host.docker.internal:8099
+      - HARMATTAN_URL=http://host.docker.internal:8088
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

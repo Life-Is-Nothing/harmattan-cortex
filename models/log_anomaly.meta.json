@@ -1,0 +1,17 @@
+{
+  "algorithm": "IsolationForest",
+  "samples": 240,
+  "contamination": 0.12,
+  "features": [
+    "events",
+    "failed",
+    "success",
+    "invalid",
+    "sudo",
+    "breakin",
+    "root",
+    "night",
+    "users",
+    "fail_ratio"
+  ]
+}
